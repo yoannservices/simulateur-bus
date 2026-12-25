@@ -1,6 +1,6 @@
 # Simulateur de bus
 
-Version : 1.0.0 (2026-12-25)
+Version : 1.0.1 (2026-12-25)
 
 Ancien nom : Bus City Simulator. Dossier et clés de sauvegarde inchangés.
 
@@ -23,10 +23,10 @@ Three.js seul (copie locale dans `lib/`, r186), aucun npm. La ville est génér�
 Les modules ES exigent un serveur HTTP (le double-clic sur `index.html` ne marche pas) :
 
 ```
-npx --yes http-server . -p 5180 -c-1 -o
+python -m http.server 8000
 ```
 
-puis http://localhost:5180/loisirs/simulateur-bus/
+puis http://localhost:8000/loisirs/simulateur-bus/
 
 ## Touches
 
